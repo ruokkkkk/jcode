@@ -1,0 +1,19 @@
+target/
+*.class
+*.war
+*.iml
+.idea/
+*.log
+.jcode/
+!.jcode/workspace/AGENTS.md
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+.claude
+.antigravitycli
